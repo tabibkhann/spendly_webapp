@@ -153,7 +153,7 @@ def login():
 
 
 # ------------------------------------------------------------------ #
-# Placeholder routes — students will implement these                  #
+# Static pages, logout and expenses                                   #
 # ------------------------------------------------------------------ #
 
 
