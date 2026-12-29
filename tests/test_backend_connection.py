@@ -44,7 +44,7 @@ def test_get_recent_transactions_with_expenses(seeded_db):
     dates = [tx["date"] for tx in transactions]
     assert dates == sorted(dates, reverse=True)
     for tx in transactions:
-        assert set(tx.keys()) == {"date", "description", "category", "amount"}
+        assert set(tx.keys()) == {"id", "date", "description", "category", "amount"}
 
 
 def test_get_recent_transactions_no_expenses(seeded_db):
